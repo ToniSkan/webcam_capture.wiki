@@ -3,6 +3,7 @@ Welcome to the webcam_capture wiki!
 
 
 INSTRUCTIONS TO INSTALL:
+
 a.Once logged in your git account, go to: https://github.com/ToniSkan/webcam_capture.git and find the button “fork”. Click it!. This action “forks” this repository to your git space, so it creates a new repository in your git space with the same content.
 
 b.Clone YOUR recently created (forked) repository:
